@@ -1,0 +1,16 @@
+/* qss/ubuntu_style.qss */
+QMainWindow {
+    background-color: #4E4E4E;
+}
+
+QPushButton {
+    background-color: #E95420; /* Naranja de Ubuntu */
+    color: white;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 14px;
+}
+
+QPushButton:hover {
+    background-color: #F1744D;
+}
